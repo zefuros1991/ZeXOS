@@ -15,7 +15,7 @@
 _pkgname=noctalia
 pkgname=noctalia-zexos
 pkgver=5.1.0
-pkgrel=3
+pkgrel=4
 pkgdesc='A sleek, customizable desktop shell crafted for Wayland'
 arch=('x86_64' 'aarch64')
 url='https://github.com/noctalia-dev/noctalia'

@@ -1,7 +1,7 @@
 # Written by scripts/make-prebuilt.sh -- don't edit by hand.
 # Files: https://github.com/zefuros1991/ZeXOS/releases/tag/prebuilt
 # name version file sha256 [built against Qt]
-noctalia-zexos 5.1.0-3 noctalia-zexos-5.1.0-3-x86_64.pkg.tar.zst d64d9d01800764b844c78df4faffa7bee4e59e730ade1d3f16a13938b2584815
+noctalia-zexos 5.1.0-4 noctalia-zexos-5.1.0-4-x86_64.pkg.tar.zst 54d770042595b4123af0e897cb695ef707e581d134171e0e8362e16ca47dda29
 pixie-sddm-zexos 3.0-3 pixie-sddm-zexos-3.0-3-any.pkg.tar.zst 1d5a4e274ade63c5e9e09bb5dd25d2661f347557d60f2bcee3d015fc4e966488
 bibata-cursor-zexos 2.0.7-1 bibata-cursor-zexos-2.0.7-1-any.pkg.tar.zst 77ab31fc78eb1518cad4c962d8e92131013f6debb6a3fcfdd18dde0d5f7cd34b
 roller 0.1.0.r4.g184debe-5 roller-0.1.0.r4.g184debe-5-x86_64.pkg.tar.zst bf067d138b887d290733c487bdca815a4a394bb5fb8b051b102f58ca5768373a
@@ -20,4 +20,4 @@ zexos-drivers 0.3.1-1 zexos-drivers-0.3.1-1-any.pkg.tar.zst 773bc845881c4388973d
 zexos-keyring 20261031-1 zexos-keyring-20261031-1-any.pkg.tar.zst 24e087c978816ec5a56fab3633402582cdaf2c07a943bacf6ac41ed730c92235
 qt6ct-kde 0.11-11 qt6ct-kde-0.11-11-x86_64.pkg.tar.zst a4d3c342aea98be1e9a1c748cae2dbe8e9ecd62fba8cb32a5745bc99e62ca4f4 qt=6.12.0-3
 mango-overview 0.1.2-1 mango-overview-0.1.2-1-x86_64.pkg.tar.zst 6e0baf042fef67b9187eef11fbb5f00c82efc00a0a8f7aeef562e7e2347343b4 qt=6.12.0-3
-zexos.db repo zexos.db f8531bdb4f13dd6a6488f251146b51755332aa67dbf09471bebf75d61de061c6
+zexos.db repo zexos.db 19384ed580251afe85dba9f2f36a9107d3f3a6a85193f8ff4508335e5f79cdbc

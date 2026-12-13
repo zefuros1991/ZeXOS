@@ -46,7 +46,35 @@ Nothing yet.
 
 ### Known issues
 
-Same as in [2.0.0](#200---2026-11-04) until something changes.
+Same as in [2.0.1](#201---2026-12-13) until something changes.
+
+## [2.0.1] - 2026-12-13
+
+A fix for a fresh install that came up with no bar, launcher, menus or
+wallpaper.
+
+### New features
+
+Nothing.
+
+### Small changes
+
+Nothing.
+
+### Fixed
+
+- **Noctalia did not start after a fresh install.** The ZeXOS build of
+  Noctalia (`noctalia-zexos`) was made against an older image library
+  (libjxl 0.12). A fresh install runs a full upgrade, which brings in the
+  newer libjxl, and Noctalia then stopped at start with "cannot open shared
+  object file: libjxl.so.0.12". The desktop came up empty. `noctalia-zexos`
+  5.1.0-4 is built against the current library. Already installed and
+  affected? Run `sudo pacman -Syu`. The other ZeXOS packages were checked and
+  are fine.
+
+### Known issues
+
+Same as in [2.0.0](#200---2026-11-04).
 
 ## [2.0.0] - 2026-11-04
 
@@ -459,7 +487,8 @@ Nothing.
 
 None recorded.
 
-[Unreleased]: https://github.com/zefuros1991/ZeXOS/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/zefuros1991/ZeXOS/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/zefuros1991/ZeXOS/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/zefuros1991/ZeXOS/compare/v1.2.1...v2.0.0
 [1.2.1]: https://github.com/zefuros1991/ZeXOS/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/zefuros1991/ZeXOS/compare/v1.1.0...v1.2.0
